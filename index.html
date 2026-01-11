@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Школа программирования «Hello World»</h1>
+    <hr>
+    <p>Здравствуйте! Мы очень рады, что <span class="italic">Вы</span> решили присоединиться к нам! <br>
+Пожалуйста, заполните форму регистрации ниже</p>
+<form action="">
+    <div class="toggler">
+        <a href="signin.html">Войти</a>
+        <a href="#" class="active">Регистрация</a>
+    </div>
+    <div class="fields">
+        <p>Придумай логин</p>
+        <input type="text" placeholder="Придумай логин">
+        <p>Придумай пароль</p>
+        <input type="password" placeholder="Придумай пароль">
+        <p>Выбери пол</p>
+        <div class="wrapper">
+            <input type="radio" name="gender" id="male">
+            <label for="male">Мужской</label> 
+            <input type="radio" name="gender" id="female">   
+            <label for="female">Женский</label>    
+        </div>
+        <p>Выбери желаемые курсы</p>
+        <div class="wrapper">
+            <input type="checkbox" name="courses" id="frontend">
+            <label for="frontend">Frontend</label> 
+            <input type="checkbox" name="courses" id="roblox">   
+            <label for="roblox">Roblox</label>    
+            <input type="checkbox" name="courses" id="figma">   
+            <label for="figma">Figma</label>    
+            <input type="checkbox" name="courses" id="scratch">   
+            <label for="scratch">Scratch</label>    
+            <input type="checkbox" name="courses" id="python">   
+            <label for="python">Python</label>    
+            <input type="checkbox" name="courses" id="unity">   
+            <label for="unity">Unity</label>    
+        </div>
+        <p>Расскажи немного о себе,о своих достижениях и мечтах</p>
+        <textarea name="" id="" placeholder="Расскажи о себе!" class="about"></textarea>
+        <input type="submit" class="form-btn">
+        <hr>
+    </div>
+</form>
+</body>
+</html>
